@@ -1,0 +1,26 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 96, in script
+    $ theo_points += 1
+  File "game/script.rpy", line 96, in <module>
+    $ theo_points += 1
+NameError: name 'theo_points' is not defined
+
+-- Full Traceback ------------------------------------------------------------
+
+Full traceback:
+  File "game/script.rpy", line 96, in script
+    $ theo_points += 1
+  File "C:\Users\kesha\Downloads\Applications Setup\renpy-8.2.3-sdk\renpy\ast.py", line 823, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\kesha\Downloads\Applications Setup\renpy-8.2.3-sdk\renpy\python.py", line 1178, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 96, in <module>
+    $ theo_points += 1
+NameError: name 'theo_points' is not defined
+
+Windows-10-10.0.22631 AMD64
+Ren'Py 8.2.3.24061702
+ILikeTheSoundOfYou 1.0
+Wed Jul  3 04:07:29 2024

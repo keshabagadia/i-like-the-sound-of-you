@@ -1,0 +1,18 @@
+# Ren'Py ignores
+/cache/
+tmp/
+log.txt
+errors.txt
+
+# Builds
+/game/cache/
+game/saves/
+game/persistent
+game/tl/  # only if auto-translations are temporary
+build/
+distributions/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
